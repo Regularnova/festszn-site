@@ -75,7 +75,7 @@
 <body>
 <main>
   <h1>FESTSZN Privacy Policy</h1>
-  <p class="meta">TestFlight beta &middot; Last updated: December 3, 2026</p>
+  <p class="meta">TestFlight beta &middot; Last updated: December 21, 2026</p>
 
   <div class="callout">
     <p><strong>The short version:</strong> this beta has no analytics, no ads, and no tracking. Signing in is optional. As a guest, your schedule, interests, profile, and connections stay on your iPhone. If you choose to sign in, they are stored with your account so they come back on a new or second iPhone (<a href="#account">section 3</a>). The app goes online to download the festival schedule and event images. Those requests reveal what any web request reveals, such as your IP address. We don&rsquo;t receive or keep anything else about you unless you sign in.</p>
@@ -104,7 +104,7 @@
   <ul>
     <li><strong>Accounts are optional.</strong> You can use the whole app as a guest. If you sign in, we store what <a href="#account">section 3</a> lists, and nothing else.</li>
     <li><strong>No analytics, crash-reporting, or advertising SDKs.</strong> The app contains no third-party tracking code. It doesn&rsquo;t use the advertising identifier and doesn&rsquo;t track you across other companies&rsquo; apps or websites.</li>
-    <li><strong>No location history.</strong> If you allow location, the map shows your position as a blue dot. The app never stores your location or sends it to us.</li>
+    <li><strong>No location history.</strong> If you allow location, the map shows your position as a blue dot. The app never stores your location or sends it to us. To draw your walking route to a place, the app sends Apple a rounded position (about 100&nbsp;m); see &ldquo;Apple services&rdquo; below.</li>
     <li><strong>No audio.</strong> Voice input is transcribed on your iPhone. Audio is never recorded, saved, or sent.</li>
   </ul>
   <p>We can still learn a little about you in two indirect ways: the routine request information described in <a href="#network">section 4</a>, and the crash reports and feedback Apple passes on through TestFlight (<a href="#testflight">section 7</a>).</p>
@@ -171,7 +171,7 @@
   <p>Some events have a &ldquo;See more&rdquo; link to the original listing (for example on Luma), which opens in an in-app Safari view. Links to this policy and the Terms open in Safari. Those websites receive your visit as usual under their own policies. The app doesn&rsquo;t share its data with them.</p>
 
   <h3>Apple services</h3>
-  <p>Some features rely on Apple&rsquo;s own services, under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>: the map (Apple Maps), &ldquo;Get Directions&rdquo; (opens the Apple Maps app with the venue&rsquo;s location), the one-time download of Apple&rsquo;s on-device speech and language models, Sign in with Apple if you use it, and TestFlight itself.</p>
+  <p>Some features rely on Apple&rsquo;s own services, under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>: the map (Apple Maps), walking routes (the map asks Apple&rsquo;s directions service for the walk between two places; for a walk from where you are, it sends your position rounded to about 100&nbsp;m, only if you allowed location, and the app keeps that route in memory only, never on your iPhone&rsquo;s storage), &ldquo;Get Directions&rdquo; (opens the Apple Maps app with the venue&rsquo;s location), the one-time download of Apple&rsquo;s on-device speech and language models, Sign in with Apple if you use it, and TestFlight itself.</p>
 
   <h3>Not used</h3>
   <p>No analytics, crash reporting, advertising, social media SDKs, data brokers, or tracking pixels. We don&rsquo;t sell or share personal information, and we don&rsquo;t use it for targeted advertising.</p>
@@ -191,7 +191,7 @@
   <table>
     <thead><tr><th>Permission</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td>Location (While Using)</td><td>Shows where you are on the festival map. Asked when you open Maps. Never stored, never sent, never used in the background.</td></tr>
+      <tr><td>Location (While Using)</td><td>Shows where you are on the festival map and draws your walk to a place. Asked when you open Maps. Never stored, never sent to us, never used in the background. Only a rounded position (about 100&nbsp;m) goes to Apple&rsquo;s directions service, to draw a walking route.</td></tr>
       <tr><td>Camera</td><td>Scans other attendees&rsquo; QR codes. The camera feed is only used to read the code, and nothing is saved.</td></tr>
       <tr><td>Microphone</td><td>Lets you talk instead of type during setup, on iOS 26 devices that support it. Speech is transcribed on your iPhone. Audio is never recorded or sent.</td></tr>
       <tr><td>Notifications</td><td>Reminders before sessions you&rsquo;re going to. Created on your iPhone.</td></tr>
