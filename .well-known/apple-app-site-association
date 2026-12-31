@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2XJYQMZJ8K.com.regularnova.FESTSZN"],
+        "components": [
+          { "/": "/connect", "comment": "A FESTSZN connect link (QR code or texted): opens the app, which connects." }
+        ]
+      }
+    ]
+  }
+}
